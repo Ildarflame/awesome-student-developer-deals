@@ -81,6 +81,8 @@ Getting started as a developer shouldn't cost a fortune. This list collects the 
 - [Neptune.ai](https://neptune.ai/) -- Free for individual researchers. Metadata store for MLOps. **Value:** $190/year
 - [Kaggle](https://www.kaggle.com/) -- Free GPUs and TPUs for notebook sessions. Free datasets and competitions. **Value:** Free
 
+- [HOL Guard](https://hol.org/guard) -- Firewall for any AI agent. It checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Free to start, and the code is open to students, startups and open source maintainers. **Value:** 30% off with code PROTECT-YOUR-AGENT
+
 ## Design
 
 - [Figma](https://www.figma.com/education/) -- Free Professional plan for verified students. Unlimited projects, version history, team libraries. **Value:** $144/year
