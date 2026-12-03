@@ -110,6 +110,7 @@ Getting started as a developer shouldn't cost a fortune. This list collects the 
 - [Linear](https://linear.app/startups) -- Free Standard plan for early-stage startups. Cycles, roadmaps, and integrations. **Value:** $200/year
 - [Slack](https://slack.com/intl/en-us/solutions/startups) -- Pro plan credits for startups through partner programs. **Value:** $500/year
 - [Stripe Atlas](https://stripe.com/atlas) -- US company incorporation with $5K+ in partner credits from AWS, OpenAI, and more. **Value:** $5,000+ credits
+- [Taskade](https://www.taskade.com/pricing) -- Free plan for personal and class projects. Taskade Genesis turns one prompt into a working app; Taskade EVE is the agent in the workspace. New subscribers: code **CYBER** for 30% off the first invoice on a yearly plan through December 31, 2026 — type CYBER on the payment page at checkout. Yearly Pro, Business, and Max qualify; Max monthly qualifies. Monthly Starter, Pro, and Business excluded. Enterprise and one-time license excluded. **Value:** Free tier; ~$36 off Pro yearly first invoice with CYBER ($120/yr → $84)
 - [Airtable](https://www.airtable.com/) -- Free tier with 1,200 records per base. Startups get Team plan credits. **Value:** $240/year
 - [Loom](https://www.loom.com/education) -- Free Loom Business for verified students and teachers. **Value:** $150/year
 - [Asana](https://asana.com/students) -- Free Premium for students. Project management with timeline and advanced search. **Value:** $130/year
