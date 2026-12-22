@@ -102,6 +102,7 @@ Getting started as a developer shouldn't cost a fortune. This list collects the 
 - [Unity Student Plan](https://unity.com/products/unity-student) -- Free Unity Pro for students. Game development, 3D, and AR/VR. **Value:** $2,040/year
 - [Pluralsight](https://www.pluralsight.com/) -- Free courses through Microsoft Imagine Academy and partner programs. **Value:** $300/year
 - [LinkedIn Learning](https://www.linkedin.com/) -- Free access through many university library subscriptions. **Value:** $240/year
+- [Nail Excel](https://nailexcel.com/free-excel-course-for-students) -- Free Pro access for 12 months with a verified school email. Practice Excel formulas, data analysis and timed interview tests. **Value:** $59.99/year in the US
 - [Codecademy Pro](https://www.codecademy.com/student-center) -- 35% discount for students on Pro plans. **Value:** $140/year savings
 
 ## SaaS & Productivity
