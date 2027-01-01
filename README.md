@@ -115,6 +115,7 @@ Getting started as a developer shouldn't cost a fortune. This list collects the 
 - [Asana](https://asana.com/students) -- Free Premium for students. Project management with timeline and advanced search. **Value:** $130/year
 - [1Password](https://1password.com/for/open-source) -- Free Teams account for open source projects. **Value:** $95/year
 - [Zendesk for Startups](https://www.zendesk.com/campaign/startups/) -- 6 months free on Suite plans for qualifying startups. **Value:** $3,000+
+- [Feedvote](https://feedvote.app/open-source) - Free feedback board, public roadmap, and changelog tier (plus free Business for 500+ star open-source repos and 50% off for startups).
 
 ## Entertainment
 
